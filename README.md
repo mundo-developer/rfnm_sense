@@ -18,7 +18,7 @@ No hardware is needed for the offline self-test.
 ## Install
 
 ```matlab
-addpath('C:\path\to\rfnm-wifi-sensing-v1.0.0')
+addpath('C:\path\to\rfnm_sense')
 ntReleaseTest        % offline check → "=== ntReleaseTest: ALL PASS ==="
 ```
 
